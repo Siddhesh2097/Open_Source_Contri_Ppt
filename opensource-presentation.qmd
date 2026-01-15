@@ -1,0 +1,310 @@
+---
+title: "My Contributions to Open-Source"
+subtitle: "From AdmiralMetabolic to dataviewR"
+author: "Siddhesh Pujari"
+format:
+  revealjs:
+    theme: default
+    slide-number: true
+    transition: none
+    background-transition: none
+---
+
+## What We'll Cover Today
+
+- My journey into open-source
+- Working with AdmiralMetabolic
+- Joining the Admiral Development Team
+- Collaborating on dataviewR
+- Key takeaways and how you can get started
+
+## How It All Started
+
+**Mid-2024** - Decided to dip my toes into open-source
+
+**Why?**
+
+- Wanted to give back to the community
+- Learn from experienced developers
+- Build skills beyond our day-to-day work
+- Connect with the broader statistical programming community
+
+*Spoiler: It turned out to be more rewarding than I expected!*
+
+## AdmiralMetabolic: My First Steps
+
+### What is AdmiralMetabolic?
+
+Part of the admiral family of packages - specifically focused on metabolic disease datasets
+
+### My Contributions
+
+- **Vignette Development** - Creating user-friendly tutorials and examples
+- **Documentation** - Writing clear, comprehensive function documentation
+- **Code Review** - Reviewing PRs and issues from other contributors
+
+## AdmiralMetabolic: My First Steps {.smaller}
+
+### What I Learned
+
+- How to write documentation that others actually want to read
+- The importance of clear examples
+- How open-source collaboration really works
+
+::: {.notes}
+Add screenshot: Examples of vignettes or documentation you created
+:::
+
+## The Unexpected Opportunity
+
+**A few months in...**
+
+The Admiral core team reached out:
+
+*"Would you be interested in joining the AdmiralDevelopment team?"*
+
+### My Reaction
+
+Honestly? A mix of excitement and "am I ready for this?"
+
+**But I said yes!** (Sometimes you just have to take the leap)
+
+## Leveling Up: AdmiralDevelopment Team
+
+### The Transition Phase
+
+- Spent time understanding Admiral's core architecture
+- Reviewed existing issues and PRs
+- Learned the team's workflows and standards
+- Got comfortable with the codebase
+
+## Leveling Up: AdmiralDevelopment Team
+
+### My Focus Area: Unit Testing
+
+- Took on tasks to increase test coverage
+- Wrote comprehensive unit tests for key functions
+- Ensured code reliability and caught edge cases
+
+**Why this matters**: Good tests = reliable code = happy users
+
+::: {.notes}
+Add screenshot: Example of unit tests or test coverage improvements
+:::
+
+## ConSPIC 2025: Where Connections Happen
+
+**The Conference Circuit**
+
+Attending ConSPIC 2025 was a game-changer
+
+### The Networking Moment
+
+- Same presentation session as Madhan from ICON
+- He presented **dataviewR** - a package for data visualization in clinical trials
+- We connected over our shared interests
+
+**His pitch**: "I know you've worked on admiralmetabolic. Could you help create a package website for dataviewR?"
+
+## dataviewR: A Different Kind of Contribution
+
+### The Project
+
+Helping Madhan prepare dataviewR for CRAN release
+
+### My Role
+
+- **Package Website Development** - Built using pkgdown
+- **Documentation** - Wrote comprehensive function documentation
+- **Examples** - Created practical, real-world examples
+- **Articles/Vignettes** - Developed user guides and tutorials
+
+## dataviewR: A Different Kind of Contribution
+
+### Not Much Coding, But...
+
+This taught me that open-source isn't just about code!
+
+**Result**: dataviewR v1.0 successfully released on CRAN 🎉
+
+::: {.notes}
+Add screenshot: dataviewR package website homepage
+Add logo: dataviewR logo if available
+:::
+
+## What I Learned Along the Way
+
+### Technical Skills
+
+- Package documentation best practices
+- pkgdown website creation
+- Unit testing strategies
+- Code review processes
+
+## What I Learned Along the Way
+
+### Soft Skills
+
+- Collaboration with developers across organizations
+- Clear technical writing
+- Community engagement
+- Saying "yes" to opportunities
+
+### The Surprising Part
+
+**You don't need to be an expert coder to contribute meaningfully**
+
+## The Real Benefits
+
+### For Me
+
+- Expanded my network beyond our organization
+- Learned tools and practices I use in daily work
+- Built confidence in my technical abilities
+- Created a portfolio of public contributions
+
+### For Our Work
+
+- Better understanding of package development
+- Improved documentation skills
+- Exposure to diverse approaches and solutions
+- Connections with the wider community
+
+## How YOU Can Get Started
+
+### It's Easier Than You Think!
+
+**1. Start Small**
+
+- Fix a typo in documentation
+- Improve an example
+- Report a bug you've encountered
+
+**2. Pick Projects You Use**
+
+- You already understand the domain
+- You're motivated to improve them
+- Your contributions will benefit you directly
+
+## How YOU Can Get Started
+
+**3. Documentation is Key**
+
+- Not everyone wants to write it
+- It's always needed
+- Great way to learn a package deeply
+
+## Practical Steps to Begin
+
+### Week 1: Explore
+
+- Browse packages you use regularly on GitHub
+- Read through open issues
+- Look for "good first issue" or "help wanted" labels
+
+### Week 2: Engage
+
+- Comment on an issue with your thoughts
+- Ask clarifying questions
+- Offer to help with documentation
+
+## Practical Steps to Begin
+
+### Week 3: Contribute
+
+- Submit a small PR (even just fixing a typo counts!)
+- Respond to feedback graciously
+- Iterate based on reviews
+
+**Remember**: Every expert was once a beginner
+
+## Common Concerns (And My Responses) {.smaller}
+
+**"I'm not good enough"**  
+→ You know more than you think. Start with what you know.
+
+**"I don't have time"**  
+→ Even 30 minutes a week adds up. Start small.
+
+**"What if I make a mistake?"**  
+→ You will! That's how we learn. Reviewers are there to help.
+
+**"I don't know where to start"**  
+→ Pick ONE package you use. Read the contributing guidelines.
+
+## Resources to Get You Started
+
+### Admiral Family
+
+- admiral, admiralonco, admiralmetabolic, admiralophtha, etc.
+- Active community, welcoming to newcomers
+- Good documentation on how to contribute
+
+### R Packages in Our Domain
+
+- Look at what you already use in your daily work
+- Clinical trial packages often need help
+
+## Resources to Get You Started
+
+### Communities
+
+- R-Ladies, R User Groups
+- ConSPIC, PhUSE conferences
+- GitHub discussions and issues
+
+## My Challenge to You
+
+**Before next month:**
+
+- Identify ONE package you'd like to contribute to
+- Read their contributing guidelines
+- Make ONE contribution (however small)
+
+**Let me know how it goes!** I'm happy to:
+
+- Help you find a project
+- Review your first contribution
+- Share more about my experience
+
+## Final Thoughts
+
+Open-source has been one of the most rewarding parts of my professional development
+
+**It's not about being perfect or knowing everything**
+
+It's about:
+
+- Being curious
+- Being willing to learn
+- Contributing what you can
+- Building community
+
+**You have valuable skills and perspectives to share**
+
+## Questions?
+
+Let's discuss:
+
+- Specific packages you're interested in
+- How to balance open-source with daily work
+- My experience with any particular aspect
+- How to get started with your first contribution
+
+**Thank you!**
+
+## Appendix: Useful Links {.smaller}
+
+**Admiral Family**
+
+- GitHub: [github.com/pharmaverse/admiral](https://github.com/pharmaverse/admiral)
+- Website: [pharmaverse.github.io/admiral](https://pharmaverse.github.io/admiral)
+
+**dataviewR**
+
+- CRAN: [cran.r-project.org/package=dataviewR](https://cran.r-project.org/package=dataviewR)
+
+**Getting Started with Open Source**
+
+- First Timers Only: [firsttimersonly.com](https://firsttimersonly.com)
+- How to Contribute to Open Source: [opensource.guide](https://opensource.guide)
